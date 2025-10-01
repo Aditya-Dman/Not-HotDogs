@@ -1,0 +1,114 @@
+[
+  {
+    "image": "Burger.jpg",
+    "path": "sample_images\\Burger.jpg",
+    "prediction": "[NOT HOT DOG] This is not a hot dog",
+    "confidence": 0.8580225110054016,
+    "top_predictions": {
+      "cheeseburger": 0.8580225110054016,
+      "plate": 0.04917659983038902,
+      "meat loaf, meatloaf": 0.02143569476902485,
+      "bagel, beigel": 0.003246616804972291,
+      "guacamole": 0.0029984533321112394
+    },
+    "timestamp": "2025-10-01T19:23:49.967967"
+  },
+  {
+    "image": "ChilliDogs.jpg",
+    "path": "sample_images\\ChilliDogs.jpg",
+    "prediction": "[HOT DOG!] This is a hot dog!",
+    "confidence": 0.9420079588890076,
+    "top_predictions": {
+      "hotdog, hot dog, red hot": 0.9420079588890076,
+      "French loaf": 0.0034661327954381704,
+      "cheeseburger": 0.0016615522326901555,
+      "pretzel": 0.0014776467578485608,
+      "ear, spike, capitulum": 0.0006823615403845906
+    },
+    "timestamp": "2025-10-01T19:23:50.112121"
+  },
+  {
+    "image": "CornDogs.jpg",
+    "path": "sample_images\\CornDogs.jpg",
+    "prediction": "[HOT DOG!] This is a hot dog!",
+    "confidence": 0.8725757598876953,
+    "top_predictions": {
+      "hotdog, hot dog, red hot": 0.8725757598876953,
+      "French loaf": 0.08800826221704483,
+      "pretzel": 0.009397006593644619,
+      "plate": 0.004505352582782507,
+      "bagel, beigel": 0.003283178899437189
+    },
+    "timestamp": "2025-10-01T19:23:50.267346"
+  },
+  {
+    "image": "Fries.jpg",
+    "path": "sample_images\\Fries.jpg",
+    "prediction": "[HOT DOG!] This is a hot dog!",
+    "confidence": 0.08380893617868423,
+    "top_predictions": {
+      "cheeseburger": 0.5104286670684814,
+      "plate": 0.25424736738204956,
+      "hotdog, hot dog, red hot": 0.08380893617868423,
+      "restaurant, eating house, eating place, eatery": 0.012549695558845997,
+      "guacamole": 0.01178986020386219
+    },
+    "timestamp": "2025-10-01T19:23:50.420915"
+  },
+  {
+    "image": "HotDogInBun.jpg",
+    "path": "sample_images\\HotDogInBun.jpg",
+    "prediction": "[HOT DOG!] This is a hot dog!",
+    "confidence": 0.9979789853096008,
+    "top_predictions": {
+      "hotdog, hot dog, red hot": 0.9979789853096008,
+      "pretzel": 0.00015288405120372772,
+      "French loaf": 0.00010407149966340512,
+      "cheeseburger": 7.805276982253417e-05,
+      "packet": 6.124551146058366e-05
+    },
+    "timestamp": "2025-10-01T19:23:50.563257"
+  },
+  {
+    "image": "pizza.jpg",
+    "path": "sample_images\\pizza.jpg",
+    "prediction": "[HOT DOG!] This is a hot dog!",
+    "confidence": 0.00045959395356476307,
+    "top_predictions": {
+      "pizza, pizza pie": 0.9908521771430969,
+      "French loaf": 0.00046936937724240124,
+      "hotdog, hot dog, red hot": 0.00045959395356476307,
+      "pretzel": 0.00019432419503573328,
+      "bakery, bakeshop, bakehouse": 0.00017753677093423903
+    },
+    "timestamp": "2025-10-01T19:23:50.705731"
+  },
+  {
+    "image": "sandwich.jpg",
+    "path": "sample_images\\sandwich.jpg",
+    "prediction": "[HOT DOG!] This is a hot dog!",
+    "confidence": 0.42254847288131714,
+    "top_predictions": {
+      "hotdog, hot dog, red hot": 0.42254847288131714,
+      "French loaf": 0.2592138350009918,
+      "bagel, beigel": 0.04121893644332886,
+      "cheeseburger": 0.029306726530194283,
+      "plate": 0.021588826552033424
+    },
+    "timestamp": "2025-10-01T19:23:50.855515"
+  },
+  {
+    "image": "test_image.jpg",
+    "path": "sample_images\\test_image.jpg",
+    "prediction": "[NOT HOT DOG] This is not a hot dog",
+    "confidence": 0.17384083569049835,
+    "top_predictions": {
+      "analog clock": 0.17384083569049835,
+      "web site, website, internet site, site": 0.15089458227157593,
+      "digital clock": 0.08457870781421661,
+      "stopwatch, stop watch": 0.022679487243294716,
+      "hook, claw": 0.01805311255156994
+    },
+    "timestamp": "2025-10-01T19:23:51.001491"
+  }
+]
